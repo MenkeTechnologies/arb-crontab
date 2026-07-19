@@ -1,0 +1,5 @@
+# crontab — The current user's scheduled cron jobs, self-sourced from `crontab -l`.
+! crontab -l every 10s
+list .crontab
+source .crontab { in }
+grid .crontab -row 0 -col 0
